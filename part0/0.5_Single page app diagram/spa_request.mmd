@@ -1,0 +1,24 @@
+sequenceDiagram
+        actor User
+
+        User ->> Browser: Types the url: https://studies.cs.helsinki.fi/exampleapp/spa
+        Browser ->> Server: Makes the GET request for the URL
+        Server ->> Browser: Returns the SPA HTML
+        Browser ->> Browser: Lodes the SPA HTML
+        Browser ->> User: Shows the SPA HTML
+        Browser ->> Server: Asks for the MAIN.CSS
+        Server ->> Browser: Returns the MAIN.CSS
+        Browser ->> Browser: Applies the MAIN.CSS styles
+        Browser ->> User: Displays the main.css styles
+        Browser ->> Server: Asks for the spa.js
+        Server ->> Browser: Returns the spa.js
+        Browser ->> Browser: Loads the spa.js
+        Browser ->> Server: Makes an async GET request for: /exampleapp/data.json
+        Server ->> Browser: Returns the data.json file
+        Browser ->> Browser: Fills the notes var with the parsed data.json content
+        Browser ->> Browser: Draws the notes
+        Browser ->> User: Shows the notes
+        Browser ->> Browser: Identifies the notes_form
+        Browser ->> Browser: Rempalce the form default behaviour.
+
+        
